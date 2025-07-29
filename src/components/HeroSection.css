@@ -1,0 +1,100 @@
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--soft-aquamarine);
+  padding: 4rem 0 3rem 0;
+  gap: 4rem;
+}
+
+.hero-image-placeholder {
+  width: 400px;
+  height: 260px;
+  background: #222;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: var(--deep-charcoal-navy);
+  margin: 0;
+}
+
+.hero-content h2 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--deep-charcoal-navy);
+  margin: 0 0 1rem 0;
+}
+
+.hero-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.hero-form input[type="email"] {
+  padding: 0.7em 1em;
+  border: 1px solid var(--muted-steel-blue);
+  border-radius: 4px;
+  font-size: 1rem;
+  flex: 1;
+  background: #fff;
+  color: var(--deep-charcoal-navy);
+}
+
+.hero-form button {
+  background: var(--deep-charcoal-navy);
+  color: var(--light-mist-gray);
+  font-weight: 600;
+  border-radius: 4px;
+  padding: 0.7em 1.5em;
+  border: none;
+  font-size: 1rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.hero-form button:hover {
+  background: var(--muted-steel-blue);
+  color: var(--deep-charcoal-navy);
+}
+
+.hero-google-signup {
+  margin-top: 0.5rem;
+  color: var(--deep-charcoal-navy);
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3em;
+  cursor: pointer;
+}
+
+.hero-google-signup .arrow {
+  font-size: 1.2em;
+}
+
+@media (max-width: 900px) {
+  .hero-section {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem 0 1.5rem 0;
+  }
+  .hero-image-placeholder {
+    width: 90vw;
+    max-width: 350px;
+    height: 180px;
+  }
+  .hero-content {
+    max-width: 95vw;
+  }
+} 
